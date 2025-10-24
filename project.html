@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amazon Clone - Demo</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-K1qjQ+NcFJj8b3+6m3e6Pp3bGJtG2Qe+e0sZ6v5q0x5q5q6e6b6c6a6d6f6g6h6i"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <style> :root{
+  --amazon-blue: #131921;
+  --amazon-yellow: #ff9900;
+  --max-width: 1200px;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:var(--font-sans);
+  background:#f3f3f3;
+  color:#111;
+}
+
+
+.site-header{background:var(--amazon-blue); color:#fff; box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+.topbar{
+  max-width:var(--max-width);
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  padding:12px;
+}
+.logo{
+  font-size:22px;
+  font-weight:700;
+  color:var(--amazon-yellow);
+  letter-spacing:1px;
+}
+.logo-sm{font-size:12px;color:#fff;margin-left:4px;font-weight:600}
+
+
+.search-bar{
+  flex:1;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+.search-bar input{
+  flex:1;
+  padding:10px 12px;
+  border-radius:4px 0 0 4px;
+  border:0;
+  outline:none;
+}
+.search-bar button{
+  padding:10px 14px;
+  border-radius:0 4px 4px 0;
+  border:0;
+  background:#febd69;
+  cursor:pointer;
+}
+
+
+.header-nav{display:flex; gap:18px; align-items:center}
+.header-nav .nav-item{color:#fff; text-decoration:none; font-size:13px; text-align:right}
+.header-nav .cart{background:rgba(255,255,255,0.06); padding:6px 10px; border-radius:4px}
+
+
+.nav-row{background:#232f3e}
+.nav-row ul{max-width:var(--max-width); margin:0 auto; padding:8px 12px; display:flex; gap:18px; list-style:none}
+.nav-row a{color:#fff; text-decoration:none; font-size:14px}
+
+
+.hero{
+  max-width:var(--max-width);
+  margin:24px auto;
+  display:flex;
+  gap:20px;
+  align-items:center;
+  padding:0 12px;
+}
+.hero-left{flex:1}
+.hero-right{flex:1; text-align:right}
+.hero h1{font-size:34px; margin:0 0 12px}
+.hero p{margin:0 0 16px; color:#333}
+.btn{
+  display:inline-block;
+  background:var(--amazon-yellow);
+  color:#111;
+  padding:10px 16px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:700;
+}
+
+
+.products{max-width:var(--max-width); margin:20px auto; padding:0 12px}
+.products h2{margin:0 0 14px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(210px,1fr));
+  gap:16px;
+}
+.card{
+  background:#fff;
+  border-radius:8px;
+  padding:12px;
+  box-shadow:0 1px 4px rgba(0,0,0,0.08);
+  text-align:center;
+}
+.card img{width:100%; height:180px; object-fit:cover; border-radius:6px}
+.card h3{font-size:15px; margin:10px 0 6px}
+.price{color:#b12704; font-weight:700; margin-bottom:10px}
+.buy{
+  background:var(--amazon-blue);
+  color:#fff;
+  border:0;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+
+.site-footer{margin-top:36px; padding:18px 12px; background:#fff}
+.footer-inner{max-width:var(--max-width); margin:0 auto; display:flex; justify-content:space-between; color:#555; font-size:14px}
+
+
+@media (max-width:720px){
+  .topbar{flex-direction:column; align-items:stretch; gap:8px}
+  .hero{flex-direction:column}
+  .hero-right{text-align:center}
+}
+</style> 
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="logo">amazon<span class="logo-sm">.clone</span></div>
+      <div class="search-bar">
+        <input type="text" placeholder="Search products, categories..." />
+        <button aria-label="Search"><i class="fa fa-search"></i></button>
+      </div>
+      <nav class="header-nav">
+        <a href="#" class="nav-item">Hello, Sign in</a>
+        <a href="#" class="nav-item">Returns<br><strong>& Orders</strong></a>
+        <a href="#" class="nav-item cart">Cart<br><strong>0</strong></a>
+      </nav>
+    </div>
+
+    <div class="nav-row">
+      <ul>
+        <li><a href="#">All</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Today's Deals</a></li>
+        <li><a href="#">Customer Service</a></li>
+        <li><a href="#">Gift Cards</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Big savings on top brands</h1>
+        <p>Discover deals, new arrivals and top picks — made with HTML & CSS.</p>
+        <a class="btn" href="#">Shop Deals</a>
+      </div>
+      <div class="hero-right">
+        <!-- placeholder image -->
+        <img src="https://via.placeholder.com/520x260.png?text=Hero+Banner" alt="hero" />
+      </div>
+    </section>
+
+    <section class="products">
+      <h2>Featured products</h2>
+      <div class="grid">
+        <!-- Repeat product card -->
+        <article class="card">
+          <img src="https://via.placeholder.com/200x200.png?text=Product+1" alt="product1" />
+          <h3>Product title 1</h3>
+          <p class="price">₹999</p>
+          <button class="buy">Add to Cart</button>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/200x200.png?text=Product+2" alt="product2" />
+          <h3>Product title 2</h3>
+          <p class="price">₹1,499</p>
+          <button class="buy">Add to Cart</button>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/200x200.png?text=Product+3" alt="product3" />
+          <h3>Product title 3</h3>
+          <p class="price">₹2,199</p>
+          <button class="buy">Add to Cart</button>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/200x200.png?text=Product+4" alt="product4" />
+          <h3>Product title 4</h3>
+          <p class="price">₹749</p>
+          <button class="buy">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>© 2025 Amazon Clone — For learning purposes</div>
+      <div class="small-links">
+        <a href="#">About</a> · <a href="#">Help</a> · <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
